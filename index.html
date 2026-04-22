@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Grade 9 Virtual Notebook</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        body {
+            background-color: aliceblue; 
+        }
+
+        .sidebar {
+            background-color: #343a40; color: white; min-height: 100vh; 
+        }
+
+        .notebook-card { 
+            background-color: #43abff; 
+            border-radius: 15px; 
+            padding: 20px; 
+            margin-bottom: 20px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+        }
+
+        .notebook-card:hover {
+            background-color: #82caff;
+            transform: translateY(-5px); 
+            box-shadow: 0px 10px 20px rgba(0,0,0,0.3) !important;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container-fluid">
+    <div class="row">
+    <div class="col-md-2 sidebar p-3">
+        <h3>Menu</h3>
+            <br>
+            <p>Dashboard</p>
+            <br>
+            <p><b>Notebooks</b></p>
+            <br>
+            <p>Tasks</p>
+            <hr>
+            <button class="btn btn-danger btn-sm" onclick="logout()">Logout</button>
+    </div>
+
+    <div class="col-md-10 p-4">
+        <h1 class="display-4">NOTEBOOKS</h1>
+
+    <div class="row mt-4">
+    <div class="col-md-4">
+        <div class="notebook-card shadow" onclick="checkSubject('Math')">
+            <h2>Math</h2>
+            <p>9 Jade</p>
+            <p>Teacher: Mr. Verba</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="notebook-card shadow" onclick="checkSubject('English')">
+            <h2>English</h2>
+            <p>9 Jade</p>
+            <p>Teacher: Ms. Avila</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="notebook-card shadow" onclick="checkSubject('PEH')">
+            <h2>PEH</h2>
+            <p>9 Jade</p>
+            <p>Teacher: Mr. Cases</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="notebook-card shadow" onclick="checkSubject('Filipino')">
+            <h2>Filipino</h2>
+            <p>9 Jade</p>
+            <p>Teacher: Ms. Francisco</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="notebook-card shadow" onclick="checkSubject('Values Education')">
+            <h2>Values Education</h2>
+            <p>9 Jade</p>
+            <p>Teacher: Mr. Buntile</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="notebook-card shadow" onclick="checkSubject('Music and Arts')">
+            <h2>Music and Arts</h2>
+            <p>9 Jade</p>
+            <p>Teacher: Mr. Martin</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="notebook-card shadow" onclick="checkSubject('Social Studies')">
+            <h2>Social Studies</h2>
+            <p>9 Jade</p>
+            <p>Teacher: Mr. Fernandez</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="notebook-card shadow" onclick="checkSubject('TLE')">
+            <h2>TLE</h2>
+            <p>9 Jade</p>
+            <p>Teacher: Ms. Del Barrio</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="notebook-card shadow" onclick="checkSubject('ICT')">
+            <h2>ICT</h2>
+            <p>9 Jade</p>
+            <p>Teacher: Mr. Santos</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="notebook-card shadow" onclick="checkSubject('Leadership Training')">
+            <h2>Leadership Training</h2>
+            <p>9 Jade</p>
+            <p>Teacher: Ms. Manodon</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="notebook-card shadow" onclick="checkSubject('Science')">
+            <h2>Science</h2>
+            <p>9 Jade</p>
+            <p>Teacher: Ms. Telavera</p>
+        </div>
+    </div>
+
+    </div>
+
+    <p id="status-msg" class="mt-3 text-muted"></p>
+
+    </div>
+    </div>
+    </div>
+
+<script>
+    let studentName = "Student Name";
+    let schoolYear = "2025-2026";
+
+    function checkSubject(subjectName) {
+        alert("Opening " + subjectName);
+    
+        document.getElementById("status-msg").innerHTML = "Current Subject: " + subjectName;
+    }
+
+    function logout() {
+        alert("Logging out of the system.");
+    }
+</script>
+
+</body>
+</html>
